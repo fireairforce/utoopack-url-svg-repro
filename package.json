@@ -18,7 +18,7 @@
   },
   "pnpm": {
     "overrides": {
-      "@utoo/pack": "1.4.12-alpha.6"
+      "@utoo/pack": "1.4.12-alpha.10"
     }
   }
 }

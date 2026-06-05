@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@utoo/pack': 1.4.12-alpha.6
+
 importers:
 
   .:
@@ -1309,58 +1312,58 @@ packages:
   '@ungap/structured-clone@1.3.1':
     resolution: {integrity: sha512-mUFwbeTqrVgDQxFveS+df2yfap6iuP20NAKAsBt5jDEoOTDew+zwLAOilHCeQJOVSvmgCX4ogqIrA0mnyr08yQ==, tarball: https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.1.tgz}
 
-  '@utoo/pack-darwin-arm64@1.4.11':
-    resolution: {integrity: sha512-xBEL22D+PbyxtiyLWisHkt3mv+nD+vSkNXR9l2ZbtE8jIPYSd8oXYjr9JYUhL7WkvT7cHZ+r60u+Y5HEqx0l2g==, tarball: https://registry.npmjs.org/@utoo/pack-darwin-arm64/-/pack-darwin-arm64-1.4.11.tgz}
+  '@utoo/pack-darwin-arm64@1.4.12-alpha.6':
+    resolution: {integrity: sha512-ESTZU7Q6QSmCxHdWzC/IPGp3tYSAKFdcuGQ9ckZDGzGpscOB5tPQ5FiNDsPv5kGyjvRY+WCK5BssyIg4sh6eSA==, tarball: https://registry.npmjs.org/@utoo/pack-darwin-arm64/-/pack-darwin-arm64-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [darwin]
 
-  '@utoo/pack-darwin-x64@1.4.11':
-    resolution: {integrity: sha512-1cfoXE+GvVym9AOexD41NCX6V4ugCvAwVb5ENTWZqY+MCDCJgzdCjFRfLtfti7vpyRczbuX5FphfoDhZg3hadg==, tarball: https://registry.npmjs.org/@utoo/pack-darwin-x64/-/pack-darwin-x64-1.4.11.tgz}
+  '@utoo/pack-darwin-x64@1.4.12-alpha.6':
+    resolution: {integrity: sha512-G25H6GJl/8ytWDKNlD0vdtUrBDPTrhF5cVHbuk2WXm2AENTsY8hU+gCTKpXHvd8PQogTLWVY7+FKW2G6CYjkaw==, tarball: https://registry.npmjs.org/@utoo/pack-darwin-x64/-/pack-darwin-x64-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [darwin]
 
-  '@utoo/pack-linux-arm64-gnu@1.4.11':
-    resolution: {integrity: sha512-Er/uu9UJOPKfrGtFZwa1SQsa+o+GIkD9lytwySIrcoxBm1gtlTveDSyj7D4Dg/cY3nVmMGoQhhluN+iPW71qMw==, tarball: https://registry.npmjs.org/@utoo/pack-linux-arm64-gnu/-/pack-linux-arm64-gnu-1.4.11.tgz}
+  '@utoo/pack-linux-arm64-gnu@1.4.12-alpha.6':
+    resolution: {integrity: sha512-+ICEjbUH6DAZCPuEJPicond3YUuaAb8SpsMVIMvhO2D1s4ylIBFWDpLdy59eTtNae0FIxepAz/Hhi9f++r+utQ==, tarball: https://registry.npmjs.org/@utoo/pack-linux-arm64-gnu/-/pack-linux-arm64-gnu-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@utoo/pack-linux-arm64-musl@1.4.11':
-    resolution: {integrity: sha512-L1FBkudER1XMiYIbFXt+icNTQnERsLQx2fliPeu0NbwQ6KT0CwzAPjFjp8prWpxXmK5Z0jV3tQX+11bedRJOIA==, tarball: https://registry.npmjs.org/@utoo/pack-linux-arm64-musl/-/pack-linux-arm64-musl-1.4.11.tgz}
+  '@utoo/pack-linux-arm64-musl@1.4.12-alpha.6':
+    resolution: {integrity: sha512-Wrg5pUi8omhdH3SwIgNqq1BAmnv23RuEHzd1cFfMktmHMxRY5Cc6+n504Z5k6+KDVNdRUPHXGNlkbjyZzM4dhQ==, tarball: https://registry.npmjs.org/@utoo/pack-linux-arm64-musl/-/pack-linux-arm64-musl-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@utoo/pack-linux-x64-gnu@1.4.11':
-    resolution: {integrity: sha512-foUYC6qmYeRZQOLw/nWlC6R9IkNvQ2tIVbKzD8stxl817JJUpS6KtFggEanUEPzYuQRuMDu96wQF5DWlCfrfLA==, tarball: https://registry.npmjs.org/@utoo/pack-linux-x64-gnu/-/pack-linux-x64-gnu-1.4.11.tgz}
+  '@utoo/pack-linux-x64-gnu@1.4.12-alpha.6':
+    resolution: {integrity: sha512-wf4y2ImUYC5tDn9twXs0bP8c2qrp4gx3d4Nc79Zj8jY4t7XHZJ+cerzKVcSiFvQ2KzFdUXh+Mgz8th57e+eiFg==, tarball: https://registry.npmjs.org/@utoo/pack-linux-x64-gnu/-/pack-linux-x64-gnu-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@utoo/pack-linux-x64-musl@1.4.11':
-    resolution: {integrity: sha512-XN2Ml+oPpd8uOqmXs+N8hQAS+0MHY8WEm6cWjbhmyDSKE+TEgNwz7kHSs6HjeS1I8bzwLLxFz0x1oW0qkbPF4w==, tarball: https://registry.npmjs.org/@utoo/pack-linux-x64-musl/-/pack-linux-x64-musl-1.4.11.tgz}
+  '@utoo/pack-linux-x64-musl@1.4.12-alpha.6':
+    resolution: {integrity: sha512-xPv9wUuHYZlsIliVV1ENS+N+BOazF2UNq6ZKBi8pGMeYAJR68B/dOU9iDCuAfXVNIPyo8o85Fjo/yFqcDSUPVQ==, tarball: https://registry.npmjs.org/@utoo/pack-linux-x64-musl/-/pack-linux-x64-musl-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@utoo/pack-shared@1.4.11':
-    resolution: {integrity: sha512-9e7qMoNGDiVbPxq4Mf3KAZvQbA5H0s0Tme7bMUBDm+ynAdfZMKfzGg4FEIZNHzF81LWJXxHNgUVnWxBNjnN2cg==, tarball: https://registry.npmjs.org/@utoo/pack-shared/-/pack-shared-1.4.11.tgz}
+  '@utoo/pack-shared@1.4.12-alpha.6':
+    resolution: {integrity: sha512-iIl6+ON83GRKaHqIKRjPqWlG/L19zCBtiQGiJ8eC2EPVy7vwml+uVZCD1oC7qPg7HJLL/T/6/RSDkeaVl0+QyA==, tarball: https://registry.npmjs.org/@utoo/pack-shared/-/pack-shared-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
 
-  '@utoo/pack-win32-x64-msvc@1.4.11':
-    resolution: {integrity: sha512-37evJkMY+NmRdu5Uw/cXfreUQar2mJMYdj/n10+vojecqZB4eoeZyHKFbOXi6hypJgztDc0cv2NWAwAyVin53A==, tarball: https://registry.npmjs.org/@utoo/pack-win32-x64-msvc/-/pack-win32-x64-msvc-1.4.11.tgz}
+  '@utoo/pack-win32-x64-msvc@1.4.12-alpha.6':
+    resolution: {integrity: sha512-lX4GG0fXQ8AmwsZMo4aeSn5SnHzKxL6mV/fZjVfQggP4OBwTjMg2/84tkeiCeVGIYi96f8VgGB3xkUq9rK8wbA==, tarball: https://registry.npmjs.org/@utoo/pack-win32-x64-msvc/-/pack-win32-x64-msvc-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack@1.4.11':
-    resolution: {integrity: sha512-mGon1CR6yem/aV0mjmW7/h+o9JaU3QIq86kMwH5txLex+SJ/8FdtzXLkRX8dpAteLMox0U3RVDHOkMR5J6s8Hg==, tarball: https://registry.npmjs.org/@utoo/pack/-/pack-1.4.11.tgz}
+  '@utoo/pack@1.4.12-alpha.6':
+    resolution: {integrity: sha512-A23KB/G3xY2UjJtIVCMXx7v7aZ5FAWFmkS0Ru+T2fw1SfBFhBgbWH6hUvyVl49gGvddQN7SXkkrrgAQB66kV0w==, tarball: https://registry.npmjs.org/@utoo/pack/-/pack-1.4.12-alpha.6.tgz}
     engines: {node: '>= 20'}
     peerDependencies:
       less: ^4.0.0
@@ -6230,7 +6233,7 @@ snapshots:
     dependencies:
       '@umijs/bundler-utils': 4.6.59
       '@umijs/bundler-webpack': 4.6.59(type-fest@0.20.2)(typescript@5.9.3)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15))
-      '@utoo/pack': 1.4.11(less-loader@11.1.0(less@4.1.3)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(less@4.1.3)(postcss@8.5.15)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(react@18.3.1))
+      '@utoo/pack': 1.4.12-alpha.6(less-loader@11.1.0(less@4.1.3)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(less@4.1.3)(postcss@8.5.15)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(react@18.3.1))
       compression: 1.8.1
       connect-history-api-fallback: 2.0.0
       cors: 2.8.6
@@ -6602,39 +6605,39 @@ snapshots:
 
   '@ungap/structured-clone@1.3.1': {}
 
-  '@utoo/pack-darwin-arm64@1.4.11':
+  '@utoo/pack-darwin-arm64@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-darwin-x64@1.4.11':
+  '@utoo/pack-darwin-x64@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-linux-arm64-gnu@1.4.11':
+  '@utoo/pack-linux-arm64-gnu@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-linux-arm64-musl@1.4.11':
+  '@utoo/pack-linux-arm64-musl@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-linux-x64-gnu@1.4.11':
+  '@utoo/pack-linux-x64-gnu@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-linux-x64-musl@1.4.11':
+  '@utoo/pack-linux-x64-musl@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack-shared@1.4.11':
+  '@utoo/pack-shared@1.4.12-alpha.6':
     dependencies:
       '@babel/code-frame': 7.22.5
       picocolors: 1.1.1
 
-  '@utoo/pack-win32-x64-msvc@1.4.11':
+  '@utoo/pack-win32-x64-msvc@1.4.12-alpha.6':
     optional: true
 
-  '@utoo/pack@1.4.11(less-loader@11.1.0(less@4.1.3)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(less@4.1.3)(postcss@8.5.15)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(react@18.3.1))':
+  '@utoo/pack@1.4.12-alpha.6(less-loader@11.1.0(less@4.1.3)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(less@4.1.3)(postcss@8.5.15)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.107.2(lightningcss@1.22.1)(postcss@8.5.15)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7)(react@18.3.1))':
     dependencies:
       '@babel/code-frame': 7.22.5
       '@hono/node-server': 1.19.14(hono@4.12.23)
       '@hono/node-ws': 1.3.1(@hono/node-server@1.19.14(hono@4.12.23))(hono@4.12.23)
       '@swc/helpers': 0.5.15
-      '@utoo/pack-shared': 1.4.11
+      '@utoo/pack-shared': 1.4.12-alpha.6
       domparser-rs: 0.0.7
       find-up: 4.1.0
       get-port: 5.1.1
@@ -6652,13 +6655,13 @@ snapshots:
       styled-jsx: 5.1.7(@babel/core@7.29.7)(react@18.3.1)
       ws: 8.21.0
     optionalDependencies:
-      '@utoo/pack-darwin-arm64': 1.4.11
-      '@utoo/pack-darwin-x64': 1.4.11
-      '@utoo/pack-linux-arm64-gnu': 1.4.11
-      '@utoo/pack-linux-arm64-musl': 1.4.11
-      '@utoo/pack-linux-x64-gnu': 1.4.11
-      '@utoo/pack-linux-x64-musl': 1.4.11
-      '@utoo/pack-win32-x64-msvc': 1.4.11
+      '@utoo/pack-darwin-arm64': 1.4.12-alpha.6
+      '@utoo/pack-darwin-x64': 1.4.12-alpha.6
+      '@utoo/pack-linux-arm64-gnu': 1.4.12-alpha.6
+      '@utoo/pack-linux-arm64-musl': 1.4.12-alpha.6
+      '@utoo/pack-linux-x64-gnu': 1.4.12-alpha.6
+      '@utoo/pack-linux-x64-musl': 1.4.12-alpha.6
+      '@utoo/pack-win32-x64-msvc': 1.4.12-alpha.6
     transitivePeerDependencies:
       - bufferutil
       - supports-color

@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'MinimalFont';
+  src: url('./fontawesome-webfont.svg')
+    format('svg');
+}
+
+.minimal-font-face {
+  font-family: 'MinimalFont';
+}
